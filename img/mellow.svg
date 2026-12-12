@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Mellow, from rive/mellow-v2/mellow.svg (the same drawing the app animates). -->
+  <defs>
+    <radialGradient id="gBody" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFA433"/>
+      <stop offset="0.5" stop-color="#F98519"/>
+      <stop offset="1" stop-color="#E0620B"/>
+    </radialGradient>
+    <linearGradient id="gStem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF962A"/>
+      <stop offset="1" stop-color="#E4680D"/>
+    </linearGradient>
+    <radialGradient id="gLimb" cx="0.35" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#FF9A2C"/>
+      <stop offset="1" stop-color="#EC700F"/>
+    </radialGradient>
+    <radialGradient id="gFoot" cx="0.4" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#E8720F"/>
+      <stop offset="1" stop-color="#C95407"/>
+    </radialGradient>
+    <radialGradient id="gCheek" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF7F6B" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FF8A70" stop-opacity="0.6"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(-67.0 -64.0) scale(3.0)">
+    <ellipse id="shadow" cx="193" cy="349" rx="66" ry="9" fill="#F1C3A0" opacity="0.6"/>
+    <g id="foot-back">
+        <ellipse cx="153" cy="304" rx="20" ry="15" transform="rotate(-38 153 304)" fill="url(#gFoot)"/>
+      </g>
+
+      <g id="stem">
+        <path d="M239 152 L246 44 C247 27 269 25 274 40 C287 58 323 72 323 121 C323 136 311 137 307 126 C300 107 286 96 266 91 L263 150 Z" fill="url(#gStem)"/>
+        <path d="M251 49 C253 40 263 39 265 47" stroke="#FFC078" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.7"/>
+      </g>
+
+      <g id="arm-left">
+        <ellipse cx="88" cy="235" rx="25" ry="18" transform="rotate(8 88 235)" fill="url(#gLimb)"/>
+      </g>
+
+      <g id="arm-right">
+        <ellipse cx="291" cy="186" rx="16" ry="26" transform="rotate(30 291 186)" fill="url(#gLimb)"/>
+      </g>
+
+      <g id="body">
+        <ellipse cx="189" cy="213" rx="96" ry="87" transform="rotate(-9 189 213)" fill="url(#gBody)"/>
+        <ellipse id="shine" cx="141" cy="156" rx="22" ry="7.5" transform="rotate(-33 141 157)" fill="#FFFFFF" opacity="0.4"/>
+        <ellipse id="shine-dot" cx="116" cy="176" rx="3.5" ry="2.5" transform="rotate(-40 116 176)" fill="#FFFFFF" opacity="0.4"/>
+
+        <g id="cheek-left">
+          <ellipse cx="139" cy="241" rx="16" ry="12" transform="rotate(-8 139 241)" fill="url(#gCheek)"/>
+          <ellipse cx="134" cy="236" rx="4.5" ry="2.6" transform="rotate(-20 134 236)" fill="#FFFFFF" opacity="0.45"/>
+        </g>
+        <g id="cheek-right">
+          <ellipse cx="261" cy="213" rx="13" ry="12" fill="url(#gCheek)"/>
+          <ellipse cx="257" cy="208" rx="4" ry="2.4" transform="rotate(-20 257 208)" fill="#FFFFFF" opacity="0.45"/>
+        </g>
+
+        <g id="eye-left">
+          <ellipse cx="161" cy="204" rx="29" ry="28" fill="#FFFFFF"/>
+          <g id="pupil-left">
+            <circle cx="167" cy="202" r="16.5" fill="#5B2A12"/>
+            <circle cx="171" cy="195" r="5.6" fill="#FFFFFF"/>
+            <path d="M160 201 l1.6 3.9 l3.9 1.6 l-3.9 1.6 l-1.6 3.9 l-1.6 -3.9 l-3.9 -1.6 l3.9 -1.6 Z" fill="#FFFFFF"/>
+          </g>
+        </g>
+        <g id="eye-right">
+          <ellipse cx="230" cy="188" rx="26" ry="26.5" fill="#FFFFFF"/>
+          <g id="pupil-right">
+            <circle cx="227" cy="187" r="16" fill="#5B2A12"/>
+            <circle cx="231" cy="180" r="5.4" fill="#FFFFFF"/>
+            <path d="M220 187 l1.5 3.7 l3.7 1.5 l-3.7 1.5 l-1.5 3.7 l-1.5 -3.7 l-3.7 -1.5 l3.7 -1.5 Z" fill="#FFFFFF"/>
+          </g>
+        </g>
+
+        <g id="mouth">
+          <path id="mouth-open" d="M181 222 C196 229 216 224 228 213 C232 234 226 255 210 258 C194 260 182 243 181 222 Z" fill="#7A2416"/>
+          <path id="tongue" d="M190 246 C196 236 215 235 223 245 C219 253 215 257 210 258 C201 259 194 254 190 246 Z" fill="#F4696B"/>
+        </g>
+      </g>
+
+      <g id="foot-front">
+        <ellipse cx="246" cy="283" rx="28" ry="23" transform="rotate(-20 246 283)" fill="url(#gFoot)"/>
+      </g>
+  </g>
+</svg>
